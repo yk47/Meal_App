@@ -1,21 +1,86 @@
 <<<<<<< HEAD
 # meal_app
 
-A new Flutter project.
+App that shows the categories on meals and the details of meals
 
-## Getting Started
 
-This project is a starting point for a Flutter application.
+## 📱 Project Overview
 
-A few resources to get you started if this is your first Flutter project:
+This is a Flutter-based mobile application that allows users to:
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+* View a list of restaurants
+* See detailed information about each restaurant
+* Perform search and filtering (if implemented)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-=======
-# Meal_App
->>>>>>> abf230a9190f5a30c2d886202666a451b96fc582
+---
+
+## ⚙️ Tech Stack
+
+* Flutter
+* Dart
+* Android (Gradle build system)
+
+---
+
+## 🛠️ Current Toolchain Configuration
+
+| Tool                        | Version    |
+| --------------------------- | ---------- |
+| Flutter SDK                 | 3.41.7     |
+| Dart SDK                    | 3.11.5     |
+| Gradle                      | 8.14       |
+| Android Gradle Plugin (AGP) | 8.11.1     |
+| JDK                         | OpenJDK 26 |
+| Java/Kotlin Compile Target  | 17         |
+| Min SDK                     | 24         |
+| Target SDK                  | 36         |
+
+---
+
+## ⚠️ Requested vs Current Mismatch
+
+| Configuration | Requested | Current |
+| ------------- | --------- | ------- |
+| JDK           | 21        | 26      |
+| Min SDK       | 23        | 24      |
+| Target SDK    | 34        | 36      |
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+* Flutter SDK installed
+* Android Studio / VS Code
+* Emulator or physical device
+
+### Installation
+
+```bash
+git clone https://github.com/yk47/Restaurant_App.git
+cd Restaurant_App
+flutter pub get
+```
+
+### Run the app
+
+```bash
+flutter run
+```
+
+
+
+
+
+## 📌 Notes
+
+* Project is currently configured with latest Flutter defaults
+* Some SDK versions differ from requested values
+* Can be adjusted based on deployment requirements
+
+---
+
+## 👨‍💻 Author
+
+Yash Karnik
